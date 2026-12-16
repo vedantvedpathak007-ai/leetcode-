@@ -31,4 +31,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+## Two Pointers
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/3884-first-matching-character-from-both-ends) |
+## String
+|  |
+| ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
