@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0066-plus-one) |
+| [0088-merge-sorted-array](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0088-merge-sorted-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/1992-find-all-groups-of-farmland) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0088-merge-sorted-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
 |  |
@@ -44,4 +46,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Sorting
+|  |
+| ------- |
+| [0088-merge-sorted-array](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0088-merge-sorted-array) |
 <!---LeetCode Topics End-->
