@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0066-plus-one](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0088-merge-sorted-array) |
+| [0136-single-number](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0136-single-number) |
 | [1992-find-all-groups-of-farmland](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/1992-find-all-groups-of-farmland) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
@@ -50,4 +51,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0088-merge-sorted-array) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
