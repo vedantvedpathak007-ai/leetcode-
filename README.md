@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0136-single-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1992-find-all-groups-of-farmland](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/1992-find-all-groups-of-farmland) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Math
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Two Pointers
 |  |
@@ -57,4 +59,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0136-single-number) |
+## Prefix Sum
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
