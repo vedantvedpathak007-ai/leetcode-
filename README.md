@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0136-single-number) |
+| [0217-contains-duplicate](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0217-contains-duplicate) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1992-find-all-groups-of-farmland](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/1992-find-all-groups-of-farmland) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0088-merge-sorted-array) |
+| [0217-contains-duplicate](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0217-contains-duplicate) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -67,4 +69,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Hash Table
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
