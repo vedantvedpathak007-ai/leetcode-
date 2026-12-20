@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0219-contains-duplicate-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/1992-find-all-groups-of-farmland) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0088-merge-sorted-array](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0088-merge-sorted-array) |
 | [0349-intersection-of-two-arrays](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/3884-first-matching-character-from-both-ends) |
 ## String
@@ -64,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -82,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0219-contains-duplicate-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Sliding Window
 |  |
 | ------- |
@@ -90,4 +94,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0349-intersection-of-two-arrays) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0350-intersection-of-two-arrays-ii) |
 <!---LeetCode Topics End-->
