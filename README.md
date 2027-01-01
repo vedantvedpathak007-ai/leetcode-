@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0389-find-the-difference](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0389-find-the-difference) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/3884-first-matching-character-from-both-ends) |
 ## Enumeration
@@ -75,10 +76,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0389-find-the-difference](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0389-find-the-difference) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0136-single-number](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0136-single-number) |
+| [0389-find-the-difference](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0389-find-the-difference) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -95,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0219-contains-duplicate-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0389-find-the-difference](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/0389-find-the-difference) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/vedantvedpathak007-ai/leetcode-/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Sliding Window
 |  |
